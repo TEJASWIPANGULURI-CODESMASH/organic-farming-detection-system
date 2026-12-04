@@ -139,7 +139,7 @@ Screenshots of the application, plant disease detection results, nutrient defici
 
 ## 👨‍💻 Developed By
 
-**[Your Name]**
+**[Panguluri Tejaswi]**
 
 B.Tech – Information Technology
 
