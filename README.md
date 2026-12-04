@@ -48,8 +48,6 @@ Based on the detection results, the system recommends suitable organic fertilize
 | Frontend | Streamlit |
 | Version Control | Git, GitHub |
 
-*Note: Update this list according to the technologies actually implemented in the project.*
-
 ## 📂 Project Structure
 
 ```text
@@ -114,8 +112,6 @@ pip install -r requirements.txt
 ```bash
 streamlit run app/app.py
 ```
-
-*Run instructions may be updated based on your final application structure.*
 
 ## 📸 Project Screenshots
 
