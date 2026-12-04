@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Project-specific files
+
+# AI model files
+*.h5
+*.keras
+*.weights
+*.onnx
+
+# Large datasets
+dataset/
